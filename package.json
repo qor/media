@@ -14,7 +14,7 @@
     "go"
   ],
   "devDependencies": {
-    "@babel/core": "^7.24.9",
+    "@babel/core": "^7.29.17",
     "@babel/preset-env": "^7.25.0",
     "gulp-babel": "^8.0.0"
   }
